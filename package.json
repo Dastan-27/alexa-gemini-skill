@@ -1,0 +1,16 @@
+{
+  "name": "alexa-gemini-pro",
+  "version": "1.0.0",
+  "description": "alexa skill for gemini",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Amazon",
+  "license": "ISC",
+  "dependencies": {
+    "ask-sdk-core": "^2.15.0",
+    "ask-sdk-model": "^1.98.0",
+    "@google/generative-ai": "^0.13.0"
+  }
+}
